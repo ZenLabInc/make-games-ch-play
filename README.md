@@ -1,9 +1,11 @@
-# make-games-ch-play — ゲーム作りちゃんねるのゲーム置き場
+# make-games-ch-skills — 移転のお知らせ
 
-YouTube「ゲーム作りちゃんねる」で作ったブラウザゲームを、誰でもその場で遊べるページです。Cloudflare Pages で公開します(ビルドなし、出力は `/`)。
+[English](#english)
 
-中身は非公開の制作リポジトリが自動で書き出します。ここで直接編集しないでください。
+YouTube「AIゲーム開発スキル研究所」のスキルのページは、2026-12-18 に https://entame-skill.jp/game/ へ移りました(株式会社ZenLab の 3 チャンネルのスキルのページを 1 つのサイトにまとめたため)。
 
----
+このリポジトリは、前の URL(https://make-games-ch.pages.dev)を同じパスの新しい URL へ 301 で転送するための `_redirects` だけを置いています。公開済みの動画の説明にある前の URL も、そのまま新しいページに届きます。中身は公開リポジトリ [ZenLabInc/entame-skill](https://github.com/ZenLabInc/entame-skill) にあります。
 
-Browser games made on the Japanese YouTube channel "ゲーム作りちゃんねる", playable by anyone. Served by Cloudflare Pages (no build, output `/`). Generated automatically from a private production repository; do not edit here.
+## English
+
+The skill pages moved to https://entame-skill.jp/game/ on 2026-12-18. This repository only holds `_redirects`, which forwards every path on https://make-games-ch.pages.dev to the same path under the new URL (301). The pages now live in [ZenLabInc/entame-skill](https://github.com/ZenLabInc/entame-skill).
